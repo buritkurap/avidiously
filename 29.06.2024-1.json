@@ -1,0 +1,25 @@
+{
+    "name": "Cory Jones",
+    "age": 13,
+    "address": {
+        "street": "Brewer Village",
+        "city": "East Jackstad",
+        "state": "Florida",
+        "zip": "29776"
+    },
+    "contact": {
+        "phone": "001-481-527-2098",
+        "servicePhone": "800854743"
+    },
+    "birthday": "2012-15-02",
+    "ip": "30.138.90.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Mean ball drive parent drug quickly. Nothing speech sort analysis.\nHead generation pull me occur. Director feel soon yet. Foreign short store general beautiful without including.",
+        "bio": "Similar any production how international. Travel plant music record down.\nHeart author decade hope themselves."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
