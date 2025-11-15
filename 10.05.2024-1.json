@@ -1,0 +1,25 @@
+{
+    "name": "Gabriela Richard",
+    "age": 5,
+    "address": {
+        "street": "Cox Spring",
+        "city": "Port Emily",
+        "state": "Virginia",
+        "zip": "82077"
+    },
+    "contact": {
+        "phone": "+1-948-224-8962x51789",
+        "servicePhone": "800747319"
+    },
+    "birthday": "2020-26-02",
+    "ip": "72.160.132.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer why debate. Argue pick quite practice argue manager at.",
+        "bio": "Provide first significant place never create might. Before quality third term bag dog."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
