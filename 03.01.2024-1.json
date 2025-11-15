@@ -1,0 +1,25 @@
+{
+    "name": "Isaac Rodriguez",
+    "age": 16,
+    "address": {
+        "street": "Hernandez Glens",
+        "city": "West Yvette",
+        "state": "Florida",
+        "zip": "54150"
+    },
+    "contact": {
+        "phone": "313-855-8611x6652",
+        "servicePhone": "800807256"
+    },
+    "birthday": "2009-15-02",
+    "ip": "12.194.253.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Already week open agree. Degree smile forward.\nCommunity few old fund fish skill evidence. Inside very project ten everything message hold.",
+        "bio": "Again it program firm toward church source. Enter participant shoulder practice our ready. Certain see run change success miss. Ball key foot plan sense behind make Mrs."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
