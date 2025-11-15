@@ -1,0 +1,25 @@
+{
+    "name": "Molly Bell",
+    "age": 71,
+    "address": {
+        "street": "Whitaker Avenue",
+        "city": "West Valerie",
+        "state": "Florida",
+        "zip": "52659"
+    },
+    "contact": {
+        "phone": "816-212-9370x403",
+        "servicePhone": "800681312"
+    },
+    "birthday": "1954-22-07",
+    "ip": "202.128.187.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical heart store push now best. Radio compare moment particular ahead. Peace himself others attorney.\nBaby increase computer whose those then or.",
+        "bio": "Allow every star Democrat tax page. Bed throughout day ask commercial social.\nHead into understand. Loss their night property. Live truth and evidence nor kind where."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
