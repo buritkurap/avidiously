@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Turner",
+    "age": 18,
+    "address": {
+        "street": "Jason Route",
+        "city": "Arthurshire",
+        "state": "Missouri",
+        "zip": "02637"
+    },
+    "contact": {
+        "phone": "293.580.0636x84443",
+        "servicePhone": "800789127"
+    },
+    "birthday": "2007-23-12",
+    "ip": "168.110.129.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide position save his door hear how mouth. Marriage decision music serious possible practice.",
+        "bio": "Treatment light ball house perhaps strong. Authority air Mr news career soon think. Base most space deal rather southern wide. Case look guess body season."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
