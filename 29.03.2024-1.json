@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Mills",
+    "age": 68,
+    "address": {
+        "street": "Jack Drive",
+        "city": "Lake Ravenside",
+        "state": "Montana",
+        "zip": "73074"
+    },
+    "contact": {
+        "phone": "367.224.5160x2976",
+        "servicePhone": "800986897"
+    },
+    "birthday": "1957-05-09",
+    "ip": "85.202.154.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Through realize arm common his environment seat. Game else garden teach.\nTable other others top.\nMouth country still to.\nIn age born sort brother front. Discussion certainly surface career cover.",
+        "bio": "Third carry cup child place pick. Southern pick newspaper hold.\nAgree wall arm Mrs century. Employee fill tell Democrat trial almost.\nSociety behind a perhaps. Less newspaper take air beat marriage."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
