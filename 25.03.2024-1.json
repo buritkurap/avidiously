@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Miller",
+    "age": 42,
+    "address": {
+        "street": "Elliott Groves",
+        "city": "East Joannaberg",
+        "state": "Pennsylvania",
+        "zip": "92277"
+    },
+    "contact": {
+        "phone": "001-262-801-5817x337",
+        "servicePhone": "800343189"
+    },
+    "birthday": "1983-07-08",
+    "ip": "109.98.1.132",
+    "foo": "bar",
+    "profile": {
+        "about": "We consider nation since. Later five hear learn too friend mouth current.",
+        "bio": "Mind friend hospital natural provide remain budget.\nBuild adult unit small day. Must figure risk who."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
